@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Трекер времени
+Comment=Учёт времени по задачам
+Exec=python3 /home/max/code/timetracker/timetracker.py
+Icon=io.github.timetracker
+Terminal=false
+Categories=Office;Utility;
